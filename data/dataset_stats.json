@@ -1,0 +1,100 @@
+{
+  "build_date": "2026-12-31",
+  "seed": 42,
+  "val_ratio": 0.1,
+  "total": 1834,
+  "train": 1649,
+  "val": 185,
+  "by_group": {
+    "concept": 9,
+    "faq": 103,
+    "single_choice": 29,
+    "table": 27,
+    "tf": 266,
+    "物品分类-其他垃圾": 450,
+    "物品分类-厨余垃圾": 326,
+    "物品分类-可回收物": 396,
+    "物品分类-有害垃圾": 228
+  },
+  "by_split_group": {
+    "train": {
+      "concept": 8,
+      "faq": 93,
+      "single_choice": 26,
+      "table": 24,
+      "tf": 239,
+      "物品分类-其他垃圾": 405,
+      "物品分类-厨余垃圾": 293,
+      "物品分类-可回收物": 356,
+      "物品分类-有害垃圾": 205
+    },
+    "val": {
+      "concept": 1,
+      "faq": 10,
+      "single_choice": 3,
+      "table": 3,
+      "tf": 27,
+      "物品分类-其他垃圾": 45,
+      "物品分类-厨余垃圾": 33,
+      "物品分类-可回收物": 40,
+      "物品分类-有害垃圾": 23
+    }
+  },
+  "item_pool_after_cleaning": {
+    "可回收物": 1243,
+    "有害垃圾": 228,
+    "厨余垃圾": 1026,
+    "其他垃圾": 1416
+  },
+  "item_selected": {
+    "有害垃圾": 228,
+    "可回收物": 396,
+    "厨余垃圾": 326,
+    "其他垃圾": 450
+  },
+  "task_counts": {
+    "faq": 103,
+    "table": 27,
+    "concept": 9,
+    "tf": 266,
+    "single_choice": 29,
+    "item-有害垃圾": 228,
+    "item-可回收物": 396,
+    "item-厨余垃圾": 326,
+    "item-其他垃圾": 450
+  },
+  "dropped_duplicate_questions": 10,
+  "item_dictionary": {
+    "raw_rows": 6591,
+    "unique_terms": 3994,
+    "repaired_names": 3,
+    "drop_by_reason": {
+      "category_word_not_item": 5,
+      "traditional_chinese_variant": 1
+    },
+    "conflicts_between_item_sources": 32,
+    "big_items_excluded": 33,
+    "conflicts_removed_by_docs": 16
+  },
+  "parsers": {
+    "zhangzhou_tf": {
+      "total_parsed": 275,
+      "bad": [],
+      "duplicate_statements_removed": 9,
+      "duplicate_statements": [
+        "被油污污染了的旧报纸是可回收物",
+        "瓜果皮核、菜根菜头属于厨余垃圾",
+        "瓜子壳是厨余垃圾",
+        "鸡翅是厨余垃圾",
+        "鸡鸭内脏是其他垃圾",
+        "家庭的枯萎鲜花属于厨余垃圾",
+        "家庭日常生活中打碎的陶瓷碗碟属于可回收物",
+        "没喝完的饮料瓶，可以直接投入可回收物收集容器",
+        "面膜是厨余垃圾"
+      ]
+    },
+    "gxfc_single_choice": {
+      "total_parsed": 30
+    }
+  }
+}

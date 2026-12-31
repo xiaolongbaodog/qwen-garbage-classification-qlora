@@ -1,0 +1,15 @@
+# Python 3.12 (Windows 11, RTX 4060 Ti 8GB)
+# torch 需从 PyTorch CUDA 12.8 源或国内镜像安装：
+#   pip install torch==2.9.1+cu128 --index-url https://mirror.nju.edu.cn/pytorch/whl/cu128 --extra-index-url https://pypi.org/simple
+torch==2.9.1+cu128
+transformers==5.27.1
+peft==0.22.0
+accelerate==1.16.0
+datasets==5.2.0
+bitsandbytes==0.51.0
+matplotlib==3.11.2
+modelscope==1.40.3
+numpy==2.6.0
+pandas==3.1.2
+safetensors==0.8.0
+tokenizers==0.23.3
